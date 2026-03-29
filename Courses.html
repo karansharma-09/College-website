@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Courses | IMS Ghaziabad (UCC)</title>
+    <style>
+        /* Base & Theme Colors */
+        :root {
+            --primary-color: #02027a;
+            --secondary-color: #ffcc00;
+            --text-dark: #333;
+            --bg-light: #f4f7f6;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        /* Navigation (Matches Home & Contact pages) */
+        .navbar {
+            background-color: #111;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--secondary-color);
+        }
+
+        /* Header */
+        .page-header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 20px;
+            margin: 0;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+
+        /* Course Layout */
+        .courses-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        /* Individual Course Card */
+        .course-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            padding: 40px;
+            border-left: 8px solid var(--primary-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .course-title {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .course-description {
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        /* Action Button */
+        .btn-action {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 10px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn-action:hover {
+            background-color: #e6b800;
+            color: #000;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar { flex-direction: column; gap: 15px; }
+            .course-card { padding: 25px; }
+            .course-title { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">IMS UCC</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html" class="active">Programs</a>
+            <a href="contacts.html">Contacts</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Our Academic Programs</h1>
+        <p style="font-size: 1.2rem; opacity: 0.9;">Empowering future leaders with industry-aligned undergraduate and postgraduate courses.</p>
+    </header>
+
+    <main class="courses-container">
+        
+        <article class="course-card">
+            <h2 class="course-title">Bachelor of Business Administration (BBA)</h2>
+            <div class="course-description">
+                <p>Bachelors of Business Administration is a 3-year professional undergraduate program, recognized for creating future leaders by crafting a learning atmosphere conducive to research, practical exposure, and entrepreneurial applications. The BBA degree program focuses on empowering the students through quality education based on innovation, entrepreneurship, and benchmarked management techniques.</p>
+                <p>IMS Ghaziabad is one of the top BBA colleges in North India that aims at creating an environment of experiential learning through exposure to a range of real-world practical problem-solving techniques and utilizing opportunities to apply learned skills in diverse business situations. Thus, choosing IMS Ghaziabad for a BBA degree college in Delhi NCR will give you immense advantages with on-campus placements.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">Bachelor of Computer Applications (BCA)</h2>
+            <div class="course-description">
+                <p>IMS Ghaziabad is one of the best colleges for BCA in Delhi NCR, offering a 3-year BCA course affiliated with the CCS University, Meerut with 240 seats. The curriculum is spread over six semesters providing academic insights and practical exposure to the budding technocrats. The institute offers great infrastructure and an excellent IT environment with well-equipped computer labs consisting of the latest microprocessor-based computers.</p>
+                <p>The BCA course is strategically divided into four areas namely problem-solving & logic building, core computing technologies, project work for practical learning, and personality enhancement. Our association with IIT Kanpur, School of Design Thinking Chennai, Coursera, ICT Academy, and Computer Society of India (CSI) allows us to provide great on-campus BCA placements in top companies.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">Bachelor of Journalism & Mass Communication (BJMC)</h2>
+            <div class="course-description">
+                <p>With the rising trend about what is happening around the Globe - Journalism & Mass Communication as an academic discipline has rapidly acquired importance. The BAJMC program is considered one of the top Journalism and Mass Communication courses in North India and one should pursue it at IMS, Ghaziabad, The best Journalism and Mass Communication College in Delhi/NCR.</p>
+                <p>At IMS Ghaziabad, emphasis is laid on creating an environment where the students get opportunities to interact with senior professionals and gain hands-on experience. The course design incorporates lively theoretical lectures, practical sessions, tutorials, classroom presentations, and take-home assignments along with field trips, study tours, projects, and an intensive internship structure.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">B.Sc. Hons. (Biotechnology)</h2>
+            <div class="course-description">
+                <p>IMS has come out to be one of the leading academic institutions of the National Capital Region of India. Under the aegis of this group, the School of Bioscience commenced its journey in the year 2002. The aim is to impart quality education and research skills to make the students competent as per industrial prerequisites and higher education.</p>
+                <p>A graduate degree in biotechnology ensures curiosity, an open, and an enquiring mind. It utilizes the raw ingredients of life to produce maximum output to help solve societal problems. To support the academic pursuit, the School of Biosciences is well equipped with infrastructural facilities and academic resources. The major strength of the department is highly qualified faculty, expert in their respective domain with vast research and academic experience.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">B.Sc. Hons. (Microbiology)</h2>
+            <div class="course-description">
+                <p>The B.Sc. Hons. Microbiology program at IMS Ghaziabad provides a comprehensive and in-depth understanding of the microbial world. Students explore crucial subjects including immunology, virology, industrial microbiology, and medical biotechnology. This program bridges theoretical concepts with intensive practical training.</p>
+                <p>Supported by our state-of-the-art life science laboratories, students gain hands-on experience in culturing, identifying, and studying microorganisms. This robust foundation prepares graduates for highly rewarding careers in healthcare diagnostics, the pharmaceutical industry, food safety, and environmental research.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">Master of International Business (MIB)</h2>
+            <div class="course-description">
+                <p>The Master of International Business (MIB) is a premier two-year postgraduate program uniquely designed to develop dynamic global business leaders. As the world becomes a single unified market, there is a massive demand for professionals who understand the complexities of cross-border trade, global economics, and international policies.</p>
+                <p>The curriculum covers global trade practices, international marketing, supply chain management, export-import procedures, and cross-cultural management. With robust industry connections, regular seminars, and global exposure, the MIB program ensures our students are immediately industry-ready for multinational corporations and global enterprises.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+        <article class="course-card">
+            <h2 class="course-title">Master of Science (M.Sc.)</h2>
+            <div class="course-description">
+                <p>Our Master of Science (M.Sc.) programs offer advanced, research-driven education in specialized scientific domains. Designed for students aiming for high-level careers in research and development, academia, or advanced industry roles, the curriculum incorporates rigorous laboratory work and advanced analytical techniques.</p>
+                <p>Students are required to undertake independent research projects, working closely with faculty experts on contemporary scientific challenges. This fosters a deep culture of innovation, critical problem-solving, and precise scientific communication, preparing graduates to excel in elite research institutes and biotech industries worldwide.</p>
+            </div>
+            <a href="#" class="btn-action">Download Syllabus</a>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Institute of Management Studies (UCC). All Rights Reserved.</p>
+    </footer>
+    
+</body>
+</html>
